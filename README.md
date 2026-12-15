@@ -72,7 +72,7 @@ I'm a **.NET Full-Stack Developer and AI Engineer** passionate about building in
 ## npm downloads
 
 <!-- AUTO_NPM_PACKAGES_START -->
-<a href="./data/npm-packages.json"><img width="100%" src="./assets/npm-packages/lifetime-5318d6d411aad6d6ceb3c0622bb957530a769a48.svg" alt="Total npm downloads since launch: Omni Skills Forge 154,049 through 2026-12-12, Agent Shadow Brain 7,549 through 2026-12-12, ExactWork Skills 850 through 2026-12-12, GTA 6 Loot Map 798 through 2026-12-12"></a>
+<a href="./data/npm-packages.json"><img width="100%" src="./assets/npm-packages/lifetime-0684dde47ade8f8fcb6b810c37a18bc2f68af9a6.svg" alt="Total npm downloads since launch: Omni Skills Forge 154,179 through 2026-12-13, Agent Shadow Brain 7,575 through 2026-12-13, ExactWork Skills 858 through 2026-12-13, GTA 6 Loot Map 811 through 2026-12-13"></a>
 
 <a href="https://www.npmjs.com/package/omni-skills-forge">Omni Skills Forge</a> · <a href="https://www.npmjs.com/package/@theihtisham/agent-shadow-brain">Agent Shadow Brain</a> · <a href="https://www.npmjs.com/package/@theihtisham/exactwork-skills">ExactWork Skills</a> · <a href="https://www.npmjs.com/package/gta6-loot-map">GTA 6 Loot Map</a>
 <!-- AUTO_NPM_PACKAGES_END -->
