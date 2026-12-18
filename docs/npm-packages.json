@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "maintainer": "theihtisham",
   "threshold": 1000,
-  "refreshedAt": "2026-12-17T15:04:53.096Z",
+  "refreshedAt": "2026-12-18T15:00:17.480Z",
   "discoveryComplete": true,
   "packages": [
     {
@@ -12,20 +12,20 @@
       "deprecated": null,
       "url": "https://www.npmjs.com/package/@theihtisham/agent-shadow-brain",
       "repository": "git+https://github.com/theihtishaam/agents-brain.git",
-      "downloads": 7766,
-      "last30Days": 879,
-      "recentStart": "2026-11-17",
-      "recentEnd": "2026-12-16",
+      "downloads": 7829,
+      "last30Days": 922,
+      "recentStart": "2026-11-18",
+      "recentEnd": "2026-12-17",
       "coverageStart": "2026-04-10",
-      "coverageEnd": "2026-12-16",
+      "coverageEnd": "2026-12-17",
       "completeSinceCreation": true,
-      "refreshedAt": "2026-12-17T15:04:51.526Z",
+      "refreshedAt": "2026-12-18T15:00:14.450Z",
       "status": "verified",
       "receipts": [
         {
-          "downloads": 7766,
+          "downloads": 7829,
           "start": "2026-04-10",
-          "end": "2026-12-16",
+          "end": "2026-12-17",
           "package": "@theihtisham/agent-shadow-brain"
         }
       ]
@@ -37,20 +37,20 @@
       "deprecated": null,
       "url": "https://www.npmjs.com/package/omni-skills-forge",
       "repository": "git+https://github.com/theihtishaam/omni-skills-forge.git",
-      "downloads": 155466,
-      "last30Days": 6877,
-      "recentStart": "2026-11-17",
-      "recentEnd": "2026-12-16",
+      "downloads": 155659,
+      "last30Days": 7013,
+      "recentStart": "2026-11-18",
+      "recentEnd": "2026-12-17",
       "coverageStart": "2026-04-12",
-      "coverageEnd": "2026-12-16",
+      "coverageEnd": "2026-12-17",
       "completeSinceCreation": true,
-      "refreshedAt": "2026-12-17T15:04:51.986Z",
+      "refreshedAt": "2026-12-18T15:00:15.426Z",
       "status": "verified",
       "receipts": [
         {
-          "downloads": 155466,
+          "downloads": 155659,
           "start": "2026-04-12",
-          "end": "2026-12-16",
+          "end": "2026-12-17",
           "package": "omni-skills-forge"
         }
       ]
@@ -62,20 +62,20 @@
       "deprecated": null,
       "url": "https://www.npmjs.com/package/@theihtisham/exactwork-skills",
       "repository": "git+https://github.com/theihtishaam/exactwork-skills.git",
-      "downloads": 903,
-      "last30Days": 248,
-      "recentStart": "2026-11-17",
-      "recentEnd": "2026-12-16",
+      "downloads": 910,
+      "last30Days": 246,
+      "recentStart": "2026-11-18",
+      "recentEnd": "2026-12-17",
       "coverageStart": "2026-11-13",
-      "coverageEnd": "2026-12-16",
+      "coverageEnd": "2026-12-17",
       "completeSinceCreation": true,
-      "refreshedAt": "2026-12-17T15:04:52.801Z",
+      "refreshedAt": "2026-12-18T15:00:16.771Z",
       "status": "verified",
       "receipts": [
         {
-          "downloads": 903,
+          "downloads": 910,
           "start": "2026-11-13",
-          "end": "2026-12-16",
+          "end": "2026-12-17",
           "package": "@theihtisham/exactwork-skills"
         }
       ]
@@ -87,20 +87,20 @@
       "deprecated": null,
       "url": "https://www.npmjs.com/package/gta6-loot-map",
       "repository": "git+https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker.git",
-      "downloads": 844,
-      "last30Days": 844,
-      "recentStart": "2026-11-17",
-      "recentEnd": "2026-12-16",
+      "downloads": 873,
+      "last30Days": 873,
+      "recentStart": "2026-11-18",
+      "recentEnd": "2026-12-17",
       "coverageStart": "2026-11-21",
-      "coverageEnd": "2026-12-16",
+      "coverageEnd": "2026-12-17",
       "completeSinceCreation": true,
-      "refreshedAt": "2026-12-17T15:04:53.096Z",
+      "refreshedAt": "2026-12-18T15:00:17.480Z",
       "status": "verified",
       "receipts": [
         {
-          "downloads": 844,
+          "downloads": 873,
           "start": "2026-11-21",
-          "end": "2026-12-16",
+          "end": "2026-12-17",
           "package": "gta6-loot-map"
         }
       ]
