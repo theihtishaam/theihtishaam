@@ -1,6 +1,6 @@
 import {readFile,writeFile,mkdir,readdir,unlink} from 'node:fs/promises';
 import {dirname} from 'node:path';
-import {projectsTimeline,latestRepositoryList,projectCard,projectGrid,projectOrder} from './project-grid.mjs';
+import {projectsTimeline,latestRepositoryList,projectCard,projectGrid,portfolioProjects} from './project-grid.mjs';
 import {starsSummary,starsMarkdown,collectNpmPackages,qualifiedPackages,npmHighlights,lifetimeDownloadsChart,lifetimeAssetPath,PRIMARY_PACKAGE} from './profile-metrics.mjs';
 const login='theihtishaam';
 const headers={'Accept':'application/vnd.github+json','User-Agent':'github-profile-refresh','X-GitHub-Api-Version':'2022-11-28'};
@@ -121,7 +121,7 @@ async function main(){
  const [u,raw,featured]=await Promise.all([api('/users/'+login),repos(),selectedPublicProjects()]);
  if(u.login!==login)throw Error('Unexpected account');
  const all=raw.filter(r=>r.owner?.login===login&&!r.private);
- const official=[...all].sort(projectOrder);
+ const official=portfolioProjects(all);
  const display=[...official,...featured.filter(r=>!official.some(p=>p.name.toLowerCase()===r.name.toLowerCase()))];
  const date=new Date().toISOString();
  const receivedStars=starsSummary(all,login);

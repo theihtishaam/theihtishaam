@@ -4,18 +4,18 @@ import {xml} from './profile-metrics.mjs';
 const projects = new Map([
   ['agents-brain', {
     title: 'Agent Shadow Brain', coverAlt: 'A luminous glass brain representing shared project memory', subject: ['Shared', 'memory'], color: '#b1dacf', icon: 'memory',
-    description: 'Save a decision or a handoff in one coding tool and pick it up in another. The Brain Hub shows recorded exchanges in the workspace.',
-    links: [['Recorded handoff', 'https://raw.githubusercontent.com/theihtishaam/agents-brain/v7.25.0/docs/assets/7.25.0-agent-traffic.gif']]
+    description: 'Save a decision and its source in one coding agent. Pick up the task in another, or check which previous attempt passed before retrying a fix.',
+    links: [['Watch a handoff', 'https://raw.githubusercontent.com/theihtishaam/agents-brain/v7.25.0/docs/assets/7.25.0-agent-traffic.gif'], ['Download retry report (preview)', 'https://github.com/theihtishaam/agents-brain/releases/download/v7.29.0-rc.2/retry-history.html']]
   }],
   ['ai-change-reviewer', {
-    title: 'AI Change Reviewer', coverPath: 'docs/dashboard.png', coverAlt: 'A split code review with one accepted change and one rejected change', subject: ['Code', 'review'], color: '#94dcbd', icon: 'check',
-    description: 'Compare Git changes side by side, keep just the edits you want and test that exact selection. If it fails, find which omitted changes restore a passing test.',
-    links: [['Install from npm', 'https://www.npmjs.com/package/@theihtisham/ai-change-reviewer'], ['Download the demo', 'https://github.com/theihtishaam/ai-change-reviewer/releases/download/v1.2.0/review-dashboard.html']]
+    title: 'AI Change Reviewer', coverPath: 'docs/agent-review.png', coverAlt: 'Pending decisions on a retry limit and a debug log, each with a separate agent recommendation', subject: ['Code', 'review'], color: '#94dcbd', icon: 'check',
+    description: 'Keep a payment fix, reject a debug log in the same file and test just the edits you chose. Compare suggestions from coding assistants before you decide.',
+    links: [['Download review demo (preview)', 'https://github.com/theihtishaam/ai-change-reviewer/releases/download/v1.3.0-rc.2/agent-review.html'], ['Install from npm', 'https://www.npmjs.com/package/@theihtisham/ai-change-reviewer']]
   }],
   ['Wondertrail', {
     title: 'Wondertrail', coverPath: 'docs/screens/cover.png', coverAlt: 'Wondertrail’s fox, handwriting practice, Number Rally and a pizza fraction puzzle', subject: ['Offline', 'learning'], color: '#ffcc73', icon: 'map',
-    description: 'Trace letters, race through maths puzzles and practise 30 languages together on one device. Play offline without ads, accounts or tracking.',
-    links: [['Android releases', 'https://github.com/theihtishaam/Wondertrail/releases/latest'], ['Explore the games', 'https://github.com/theihtishaam/Wondertrail#readme']]
+    description: 'Steer through the right number gate, trace letters or spell picture words. Share one device and play offline without ads, accounts or tracking.',
+    links: [['Download browser game', 'https://github.com/theihtishaam/Wondertrail/releases/download/v4.2.0/Wondertrail.html'], ['Android preview', 'https://github.com/theihtishaam/Wondertrail/releases/tag/v4.2.0'], ['Screenshots', 'https://github.com/theihtishaam/Wondertrail/blob/main/docs/Gallery.md']]
   }],
   ['Procure-guard-ai', {
     title: 'ProcureGuard AI', coverAlt: 'Best Use of AI/ML API award beside the ProcureGuard project cover', subject: ['Vendor', 'review'], color: '#ffb863', icon: 'award',
@@ -23,9 +23,9 @@ const projects = new Map([
     links: [['Watch demo', 'https://youtu.be/KhKxOJJEYho'], ['See award', 'https://www.linkedin.com/posts/lablab-ai_meet-the-ai-that-can-veto-its-own-approval-activity-7487495363164233728-iQSx']]
   }],
   ['exactwork-skills', {
-    title: 'ExactWork Skills', coverAlt: 'ExactWork’s sequence from understanding the task to verifying the result', subject: ['Agent', 'workflows'], color: '#c9bfea', icon: 'check',
-    description: 'Six portable skills for execution, research, review, handoff, context, and learning. Choose the instructions a project needs.',
-    links: [['Explore the six skills', './docs/projects/exactwork-skills.md']]
+    title: 'Exactwork Skills', coverAlt: 'ExactWork’s sequence from understanding the task to verifying the result', subject: ['Agent', 'workflows'], color: '#c9bfea', icon: 'check',
+    description: 'Follow an export bug from the first failing example to a verified fix. Six portable skills help coding agents check evidence and hand off unfinished work.',
+    links: [['Try the export task', 'https://github.com/theihtishaam/exactwork-skills#try-it-on-a-real-task'], ['Setup', 'https://github.com/theihtishaam/exactwork-skills#start-here']]
   }],
   ['GTA-6-Interactive-Map-and-Loot-Tracker', {
     title: 'GTA 6 Loot Map', coverAlt: 'GTA 6 Loot Map cover showing two travelers at a Leonida marina', subject: ['Leonida', 'field atlas'], color: '#ff9b80', icon: 'map',
@@ -33,9 +33,9 @@ const projects = new Map([
     links: [['View map', 'https://raw.githubusercontent.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker/v0.1.3/docs/quickstart/reward-map.webp'], ['Player guide', 'https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker#readme']]
   }],
   ['omni-skills-forge', {
-    title: 'Omni Skills Forge', coverAlt: '50,000+ agent skills arranged as a color-coded catalog', subject: ['Skill', 'library'], color: '#9dccf3', icon: 'catalog',
-    description: 'Search 50,000+ agent skills by task, turn on the ones a workspace needs, or combine several into a project skill.',
-    links: [['Dashboard walkthrough', 'https://github.com/theihtishaam/omni-skills-forge#open-it-in-your-project']]
+    title: 'Omni Skills Forge', coverAlt: 'A library of Markdown guides arranged as a color-coded catalog', subject: ['Skill', 'library'], color: '#9dccf3', icon: 'catalog',
+    description: 'Combine form handling and accessibility guidance into one checkout review skill. Search 50,000+ Markdown files and export a reusable SKILL.md.',
+    links: [['Dashboard walkthrough', 'https://github.com/theihtishaam/omni-skills-forge#open-it-in-your-project'], ['Build a skill', 'https://github.com/theihtishaam/omni-skills-forge#ask-your-agent-to-make-a-skill']]
   }],
   ['CiviTwin', {
     title: 'CivicTwin Δ', coverAlt: 'Two model buildings represent a baseline and a changed tax scenario', subject: ['Tax', 'scenarios'], color: '#f2d382', icon: 'ledger',
@@ -68,12 +68,17 @@ const projects = new Map([
   }]
 ]);
 
-const rank = new Map(['agents-brain', 'ai-change-reviewer', 'Wondertrail', 'GTA-6-Interactive-Map-and-Loot-Tracker', 'omni-skills-forge', 'Procure-guard-ai', 'exactwork-skills', 'CiviTwin'].map((name, index) => [name, index]));
+const rank = new Map(['ai-change-reviewer', 'agents-brain', 'Wondertrail', 'exactwork-skills', 'omni-skills-forge', 'Procure-guard-ai', 'GTA-6-Interactive-Map-and-Loot-Tracker', 'CiviTwin'].map((name, index) => [name, index]));
 rank.set('theihtishaam', Infinity);
 export const projectOrder = (a, b) =>
   (rank.get(a.name) ?? 100) - (rank.get(b.name) ?? 100) ||
   (b.pushed_at || b.pushedAt || '').localeCompare(a.pushed_at || a.pushedAt || '') ||
   a.name.localeCompare(b.name);
+
+// Directory forks support contributions. Keep them out of the portfolio and its timeline.
+export function portfolioProjects(repositories) {
+  return repositories.filter(repo => !repo.fork && !repo.private).sort(projectOrder);
+}
 
 function publicRepoUrl(repo) {
   const url = repo.html_url || repo.url;
@@ -178,6 +183,6 @@ export function projectGrid(repositories, date) {
     rows.push('<tr>\n' + cards.slice(i, i + 2).join('\n') + '\n</tr>');
   }
   const gallery = rows.length ? '<table>\n' + rows.join('\n') + '\n</table>' : 'No public repositories yet.';
-  return gallery + '\n\n' + cards.length + ' public repositories · Updated ' + date.slice(0, 10) +
+  return gallery + '\n\n' + cards.length + ' featured repositories · Updated ' + date.slice(0, 10) +
     ' · [Browse on GitHub](https://github.com/theihtishaam?tab=repositories) · [Project directory](./docs/PUBLIC_PROJECTS.md)\n';
 }

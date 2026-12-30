@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {projectGrid,projectCard,latestRepositories,latestRepositoryList} from './project-grid.mjs';
+import {projectGrid,projectCard,latestRepositories,latestRepositoryList,portfolioProjects} from './project-grid.mjs';
 const repo=name=>({name,html_url:`https://github.com/theihtishaam/${name}`,description:'Public project'});
 test('the grid includes every public repository, highlights the chosen projects and never collapses',()=>{
  const repos=[...Array.from({length:65},(_,i)=>repo(`future-${i}`)),repo('theihtishaam'),repo('exactwork-skills'),repo('Procure-guard-ai'),repo('agents-brain')];
@@ -12,8 +12,8 @@ test('the grid includes every public repository, highlights the chosen projects 
   assert.ok(grid.includes(path), path);
  }
  assert.ok(grid.indexOf('agents-brain.webp')<grid.indexOf('Procure-guard-ai.webp'));
- assert.ok(grid.indexOf('Procure-guard-ai.webp')<grid.indexOf('exactwork-skills.webp'));
- assert.ok(grid.indexOf('exactwork-skills.webp')<grid.indexOf('future-0.svg'));
+ assert.ok(grid.indexOf('exactwork-skills.webp')<grid.indexOf('Procure-guard-ai.webp'));
+ assert.ok(grid.indexOf('Procure-guard-ai.webp')<grid.indexOf('future-0.svg'));
  assert.doesNotMatch(grid,/<details|<summary|show.more/i);
 });
 test('public metadata cannot inject markup or an unsafe repository link',()=>{
@@ -44,16 +44,30 @@ test('repository cards display received stars only when positive',()=>{
 });
 test('the new project cards survive refresh and use their own published covers',()=>{
  const covers = {
-  'ai-change-reviewer': 'docs/dashboard.png', Wondertrail: 'docs/screens/cover.png',
+  'ai-change-reviewer': 'docs/agent-review.png', Wondertrail: 'docs/screens/cover.png',
   'agent-autopsy': 'docs/hero1440.jpg', greyhaven: 'docs/opening.png',
   'skybreak-black-rain': 'docs/Kiosk.jpg', 'neon-reflex': 'docs/images/welcome.jpg'
  };
  const names = ['theihtishaam', 'GTA-6-Interactive-Map-and-Loot-Tracker', ...Object.keys(covers).reverse(), 'agents-brain'];
  const grid = projectGrid(names.map(repo), '2026-12-30');
  const cardNames = Array.from(grid.matchAll(/<h3><a href="https:\/\/github\.com\/theihtishaam\/([^"]+)"/g), match=>match[1]);
- assert.deepEqual(cardNames.slice(0,4), ['agents-brain','ai-change-reviewer','Wondertrail','GTA-6-Interactive-Map-and-Loot-Tracker']);
+ assert.deepEqual(cardNames.slice(0,4), ['ai-change-reviewer','agents-brain','Wondertrail','GTA-6-Interactive-Map-and-Loot-Tracker']);
  assert.deepEqual(cardNames.sort(), names.sort());
  for(const [name, path] of Object.entries(covers)){
   assert.ok(grid.includes(`src="https://raw.githubusercontent.com/theihtishaam/${name}/main/${path}"`),name);
+ }
+});
+test('a new contribution fork cannot displace an original project in the gallery or timeline',()=>{
+ const names=['ai-change-reviewer','agents-brain','Wondertrail','exactwork-skills','omni-skills-forge'];
+ const input=[{...repo('directory'),fork:true,created_at:'2026-12-31'}, {...repo('private'),private:true},
+   ...[...names].reverse().map(name=>({...repo(name),created_at:'2026-12-15'}))];
+ const visible=portfolioProjects(input);
+ assert.deepEqual(visible.map(p=>p.name),names);
+ assert.equal(input[0].name,'directory');
+ assert.doesNotMatch(latestRepositoryList(visible),/directory|private/);
+ const html=projectGrid(visible,'2026-12-30');
+ assert.doesNotMatch(html,/\/directory"|\/private"/);
+ for(const path of ['agent-review.html','retry-history.html','Wondertrail.html','#try-it-on-a-real-task','#ask-your-agent-to-make-a-skill']){
+  assert.ok(html.includes(path),path);
  }
 });

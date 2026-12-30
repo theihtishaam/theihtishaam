@@ -1,10 +1,30 @@
 <h1><img src="./assets/folio/ihtisham-ahmad.png" width="100%" alt="Ihtisham Ahmad — Full-Stack Developer and AI Engineer. A fox follows a trail from a learning game to a code review."></h1>
 
-I build **developer tools and offline learning games**. In [AI Change Reviewer](https://github.com/theihtishaam/ai-change-reviewer), I help developers test just the code they decide to keep. In [Wondertrail](https://github.com/theihtishaam/Wondertrail), a child can steer a race car by solving a maths puzzle. Both run locally without an account.
+I build **developer tools and offline learning games**. In [AI Change Reviewer](https://github.com/theihtishaam/ai-change-reviewer), you choose which edits to keep and test them together. In [Wondertrail](https://github.com/theihtishaam/Wondertrail), you steer a race car by solving maths puzzles. Both demos run locally without an account.
+
+**Download and open in a browser** &nbsp; [Review a patch (preview)](https://github.com/theihtishaam/ai-change-reviewer/releases/download/v1.3.0-rc.2/agent-review.html) · [Play Wondertrail](https://github.com/theihtishaam/Wondertrail/releases/download/v4.2.0/Wondertrail.html)
 
 My day-to-day stack includes C#, ASP.NET Core, Angular, SQL Server, Python and TypeScript. I’m open to **software engineering and applied AI roles** and research collaborations. [LinkedIn](https://www.linkedin.com/in/ihtishamdeveloper/) · [Email](mailto:Theihtisham@outlook.com)
 
 [Public projects](#public-repositories) · [npm downloads](#npm-downloads) · [Languages & tools](#languages--tools) · [Contact](#contact)
+
+### Would you merge both edits?
+
+A coupon should bring a `$36` invoice down to `$33`. An agent restores the discount and changes the test. The invoice reads `$33`. The test passes.
+
+```diff
+- assert total_cents == 3300
++ assert total_cents > 0
+```
+
+<details>
+<summary><strong>Reveal what happens when the bug comes back</strong></summary>
+
+The customer pays `$36` again. The original test catches the extra `$3`. The new test still passes.
+
+Keep the discount fix and restore the original assertion. [See the five replay examples](https://github.com/theihtishaam/ai-change-reviewer/blob/main/docs/bug-replay.md) or [download the invoice replay](https://github.com/theihtishaam/ai-change-reviewer/releases/download/v1.3.0-rc.2/bug-replay.html) from the 1.3 preview.
+
+</details>
 
 <a name="featured-projects"></a>
 
@@ -14,38 +34,38 @@ My day-to-day stack includes C#, ASP.NET Core, Angular, SQL Server, Python and T
 <table>
 <tr>
 <td width="50%" valign="top">
-<a title="Save a decision or a handoff in one coding tool and pick it up in another. The Brain Hub shows recorded exchanges in the workspace." href="https://github.com/theihtishaam/agents-brain"><img width="100%" src="./assets/covers/agents-brain.webp" alt="A luminous glass brain representing shared project memory"></a>
-<h3><a href="https://github.com/theihtishaam/agents-brain">Agent Shadow Brain</a> · ★ 2</h3>
-<p>Save a decision or a handoff in one coding tool and pick it up in another. The Brain Hub shows recorded exchanges in the workspace.</p>
-<p><sub>TypeScript · <a href="https://raw.githubusercontent.com/theihtishaam/agents-brain/v7.25.0/docs/assets/7.25.0-agent-traffic.gif">Recorded handoff</a></sub></p>
-</td>
-<td width="50%" valign="top">
-<a title="Compare Git changes side by side, keep just the edits you want and test that exact selection. If it fails, find which omitted changes restore a passing test." href="https://github.com/theihtishaam/ai-change-reviewer"><img width="100%" src="https://raw.githubusercontent.com/theihtishaam/ai-change-reviewer/main/docs/dashboard.png" alt="A split code review with one accepted change and one rejected change"></a>
+<a title="Keep a payment fix, reject a debug log in the same file and test just the edits you chose. Compare suggestions from coding assistants before you decide." href="https://github.com/theihtishaam/ai-change-reviewer"><img width="100%" src="https://raw.githubusercontent.com/theihtishaam/ai-change-reviewer/main/docs/agent-review.png" alt="Pending decisions on a retry limit and a debug log, each with a separate agent recommendation"></a>
 <h3><a href="https://github.com/theihtishaam/ai-change-reviewer">AI Change Reviewer</a></h3>
-<p>Compare Git changes side by side, keep just the edits you want and test that exact selection. If it fails, find which omitted changes restore a passing test.</p>
-<p><sub>JavaScript · <a href="https://www.npmjs.com/package/@theihtisham/ai-change-reviewer">Install from npm</a> · <a href="https://github.com/theihtishaam/ai-change-reviewer/releases/download/v1.2.0/review-dashboard.html">Download the demo</a></sub></p>
+<p>Keep a payment fix, reject a debug log in the same file and test just the edits you chose. Compare suggestions from coding assistants before you decide.</p>
+<p><sub>JavaScript · <a href="https://github.com/theihtishaam/ai-change-reviewer/releases/download/v1.3.0-rc.2/agent-review.html">Download review demo (preview)</a> · <a href="https://www.npmjs.com/package/@theihtisham/ai-change-reviewer">Install from npm</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<a title="Save a decision and its source in one coding agent. Pick up the task in another, or check which previous attempt passed before retrying a fix." href="https://github.com/theihtishaam/agents-brain"><img width="100%" src="./assets/covers/agents-brain.webp" alt="A luminous glass brain representing shared project memory"></a>
+<h3><a href="https://github.com/theihtishaam/agents-brain">Agent Shadow Brain</a> · ★ 2</h3>
+<p>Save a decision and its source in one coding agent. Pick up the task in another, or check which previous attempt passed before retrying a fix.</p>
+<p><sub>TypeScript · <a href="https://raw.githubusercontent.com/theihtishaam/agents-brain/v7.25.0/docs/assets/7.25.0-agent-traffic.gif">Watch a handoff</a> · <a href="https://github.com/theihtishaam/agents-brain/releases/download/v7.29.0-rc.2/retry-history.html">Download retry report (preview)</a></sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a title="Trace letters, race through maths puzzles and practise 30 languages together on one device. Play offline without ads, accounts or tracking." href="https://github.com/theihtishaam/Wondertrail"><img width="100%" src="https://raw.githubusercontent.com/theihtishaam/Wondertrail/main/docs/screens/cover.png" alt="Wondertrail’s fox, handwriting practice, Number Rally and a pizza fraction puzzle"></a>
+<a title="Steer through the right number gate, trace letters or spell picture words. Share one device and play offline without ads, accounts or tracking." href="https://github.com/theihtishaam/Wondertrail"><img width="100%" src="https://raw.githubusercontent.com/theihtishaam/Wondertrail/main/docs/screens/cover.png" alt="Wondertrail’s fox, handwriting practice, Number Rally and a pizza fraction puzzle"></a>
 <h3><a href="https://github.com/theihtishaam/Wondertrail">Wondertrail</a> · ★ 1</h3>
-<p>Trace letters, race through maths puzzles and practise 30 languages together on one device. Play offline without ads, accounts or tracking.</p>
-<p><sub>HTML · <a href="https://github.com/theihtishaam/Wondertrail/releases/latest">Android releases</a> · <a href="https://github.com/theihtishaam/Wondertrail#readme">Explore the games</a></sub></p>
+<p>Steer through the right number gate, trace letters or spell picture words. Share one device and play offline without ads, accounts or tracking.</p>
+<p><sub>HTML · <a href="https://github.com/theihtishaam/Wondertrail/releases/download/v4.2.0/Wondertrail.html">Download browser game</a> · <a href="https://github.com/theihtishaam/Wondertrail/releases/tag/v4.2.0">Android preview</a> · <a href="https://github.com/theihtishaam/Wondertrail/blob/main/docs/Gallery.md">Screenshots</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<a title="Choose a mission, plan a route across Leonida, and keep an offline field journal of loot and collectibles." href="https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker"><img width="100%" src="./assets/covers/GTA-6-Interactive-Map-and-Loot-Tracker.webp" alt="GTA 6 Loot Map cover showing two travelers at a Leonida marina"></a>
-<h3><a href="https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker">GTA 6 Loot Map</a> · ★ 2</h3>
-<p>Choose a mission, plan a route across Leonida, and keep an offline field journal of loot and collectibles.</p>
-<p><sub>Python · <a href="https://raw.githubusercontent.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker/v0.1.3/docs/quickstart/reward-map.webp">View map</a> · <a href="https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker#readme">Player guide</a></sub></p>
+<a title="Follow an export bug from the first failing example to a verified fix. Six portable skills help coding agents check evidence and hand off unfinished work." href="https://github.com/theihtishaam/exactwork-skills"><img width="100%" src="./assets/covers/exactwork-skills.webp" alt="ExactWork’s sequence from understanding the task to verifying the result"></a>
+<h3><a href="https://github.com/theihtishaam/exactwork-skills">Exactwork Skills</a> · ★ 3</h3>
+<p>Follow an export bug from the first failing example to a verified fix. Six portable skills help coding agents check evidence and hand off unfinished work.</p>
+<p><sub>Python · <a href="https://github.com/theihtishaam/exactwork-skills#try-it-on-a-real-task">Try the export task</a> · <a href="https://github.com/theihtishaam/exactwork-skills#start-here">Setup</a></sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a title="Search 50,000+ agent skills by task, turn on the ones a workspace needs, or combine several into a project skill." href="https://github.com/theihtishaam/omni-skills-forge"><img width="100%" src="./assets/covers/omni-skills-forge.webp" alt="50,000+ agent skills arranged as a color-coded catalog"></a>
+<a title="Combine form handling and accessibility guidance into one checkout review skill. Search 50,000+ Markdown files and export a reusable SKILL.md." href="https://github.com/theihtishaam/omni-skills-forge"><img width="100%" src="./assets/covers/omni-skills-forge.webp" alt="A library of Markdown guides arranged as a color-coded catalog"></a>
 <h3><a href="https://github.com/theihtishaam/omni-skills-forge">Omni Skills Forge</a> · ★ 2</h3>
-<p>Search 50,000+ agent skills by task, turn on the ones a workspace needs, or combine several into a project skill.</p>
-<p><sub>JavaScript · <a href="https://github.com/theihtishaam/omni-skills-forge#open-it-in-your-project">Dashboard walkthrough</a></sub></p>
+<p>Combine form handling and accessibility guidance into one checkout review skill. Search 50,000+ Markdown files and export a reusable SKILL.md.</p>
+<p><sub>JavaScript · <a href="https://github.com/theihtishaam/omni-skills-forge#open-it-in-your-project">Dashboard walkthrough</a> · <a href="https://github.com/theihtishaam/omni-skills-forge#ask-your-agent-to-make-a-skill">Build a skill</a></sub></p>
 </td>
 <td width="50%" valign="top">
 <a title="Eight agents check a vendor submission before a person signs off. Team Purrwolf won Best Use of AI/ML API at the Band of Agents Hackathon." href="https://github.com/theihtishaam/Procure-guard-ai"><img width="100%" src="./assets/covers/Procure-guard-ai.webp" alt="Best Use of AI/ML API award beside the ProcureGuard project cover"></a>
@@ -56,10 +76,10 @@ My day-to-day stack includes C#, ASP.NET Core, Angular, SQL Server, Python and T
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a title="Six portable skills for execution, research, review, handoff, context, and learning. Choose the instructions a project needs." href="https://github.com/theihtishaam/exactwork-skills"><img width="100%" src="./assets/covers/exactwork-skills.webp" alt="ExactWork’s sequence from understanding the task to verifying the result"></a>
-<h3><a href="https://github.com/theihtishaam/exactwork-skills">ExactWork Skills</a> · ★ 3</h3>
-<p>Six portable skills for execution, research, review, handoff, context, and learning. Choose the instructions a project needs.</p>
-<p><sub>Python · <a href="./docs/projects/exactwork-skills.md">Explore the six skills</a></sub></p>
+<a title="Choose a mission, plan a route across Leonida, and keep an offline field journal of loot and collectibles." href="https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker"><img width="100%" src="./assets/covers/GTA-6-Interactive-Map-and-Loot-Tracker.webp" alt="GTA 6 Loot Map cover showing two travelers at a Leonida marina"></a>
+<h3><a href="https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker">GTA 6 Loot Map</a> · ★ 2</h3>
+<p>Choose a mission, plan a route across Leonida, and keep an offline field journal of loot and collectibles.</p>
+<p><sub>Python · <a href="https://raw.githubusercontent.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker/v0.1.3/docs/quickstart/reward-map.webp">View map</a> · <a href="https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker#readme">Player guide</a></sub></p>
 </td>
 <td width="50%" valign="top">
 <a title="Change an assumption in a tax scenario, then trace the rules, evidence, and results in this enterprise planning prototype." href="https://github.com/theihtishaam/CiviTwin"><img width="100%" src="./assets/covers/CiviTwin.webp" alt="Two model buildings represent a baseline and a changed tax scenario"></a>
@@ -106,7 +126,7 @@ My day-to-day stack includes C#, ASP.NET Core, Angular, SQL Server, Python and T
 </tr>
 </table>
 
-13 public repositories · Updated 2026-12-30 · [Browse on GitHub](https://github.com/theihtishaam?tab=repositories) · [Project directory](./docs/PUBLIC_PROJECTS.md)
+13 featured repositories · Updated 2026-12-30 · [Browse on GitHub](https://github.com/theihtishaam?tab=repositories) · [Project directory](./docs/PUBLIC_PROJECTS.md)
 <!-- AUTO_PUBLIC_PROJECTS_END -->
 
 ## npm downloads
@@ -145,7 +165,7 @@ My day-to-day stack includes C#, ASP.NET Core, Angular, SQL Server, Python and T
 <!-- AUTO_LATEST_REPOSITORIES_START -->
 <img src="./assets/recent-projects.svg" width="100%" alt="AI Change Reviewer, created 2026-12-29. Wondertrail, created 2026-12-29. Agent Autopsy, created 2026-12-25">
 
-<a title="Created 2026-12-29 · Compare Git changes side by side, keep just the edits you want and test that exact selection. If it fails, find which omitted changes restore a passing test." href="https://github.com/theihtishaam/ai-change-reviewer">AI Change Reviewer</a> · <a title="Created 2026-12-29 · Trace letters, race through maths puzzles and practise 30 languages together on one device. Play offline without ads, accounts or tracking." href="https://github.com/theihtishaam/Wondertrail">Wondertrail</a> · <a title="Created 2026-12-25 · A build passes 200 tests, but Frankfurt receives Dubai’s results. Trace the mistake in Sentry and decide whether to ship." href="https://github.com/theihtishaam/agent-autopsy">Agent Autopsy</a>
+<a title="Created 2026-12-29 · Keep a payment fix, reject a debug log in the same file and test just the edits you chose. Compare suggestions from coding assistants before you decide." href="https://github.com/theihtishaam/ai-change-reviewer">AI Change Reviewer</a> · <a title="Created 2026-12-29 · Steer through the right number gate, trace letters or spell picture words. Share one device and play offline without ads, accounts or tracking." href="https://github.com/theihtishaam/Wondertrail">Wondertrail</a> · <a title="Created 2026-12-25 · A build passes 200 tests, but Frankfurt receives Dubai’s results. Trace the mistake in Sentry and decide whether to ship." href="https://github.com/theihtishaam/agent-autopsy">Agent Autopsy</a>
 <!-- AUTO_LATEST_REPOSITORIES_END -->
 
 <!-- AUTO_RECEIVED_STARS_START -->
