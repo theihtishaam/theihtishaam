@@ -7,6 +7,16 @@ const projects = new Map([
     description: 'Save a decision or a handoff in one coding tool and pick it up in another. The Brain Hub shows recorded exchanges in the workspace.',
     links: [['Recorded handoff', 'https://raw.githubusercontent.com/theihtishaam/agents-brain/v7.25.0/docs/assets/7.25.0-agent-traffic.gif']]
   }],
+  ['ai-change-reviewer', {
+    title: 'AI Change Reviewer', coverPath: 'docs/preview.png', coverAlt: 'Local Git review with a stale checkout test and edits outside the requested files', subject: ['Code', 'review'], color: '#94dcbd', icon: 'check',
+    description: 'See whether the last passing test still matches your Git changes. For SQLite saves, check if a test catches a missing record, a wrong owner or a corrupted value.',
+    links: [['Install from npm', 'https://www.npmjs.com/package/@theihtisham/ai-change-reviewer'], ['Try the save challenge', 'https://github.com/theihtishaam/ai-change-reviewer#challenge-a-passing-test']]
+  }],
+  ['Wondertrail', {
+    title: 'Wondertrail', coverPath: 'docs/screens/cover.png', coverAlt: 'Wondertrail’s fox, handwriting practice, Number Rally and a pizza fraction puzzle', subject: ['Offline', 'learning'], color: '#ffcc73', icon: 'map',
+    description: 'Trace letters, race through maths puzzles and practise 30 languages together on one device. Play offline without ads, accounts or tracking.',
+    links: [['Android releases', 'https://github.com/theihtishaam/Wondertrail/releases/latest'], ['Explore the games', 'https://github.com/theihtishaam/Wondertrail#readme']]
+  }],
   ['Procure-guard-ai', {
     title: 'ProcureGuard AI', coverAlt: 'Best Use of AI/ML API award beside the ProcureGuard project cover', subject: ['Vendor', 'review'], color: '#ffb863', icon: 'award',
     description: 'Eight agents check a vendor submission before a person signs off. Team Purrwolf won Best Use of AI/ML API at the Band of Agents Hackathon.',
@@ -32,13 +42,33 @@ const projects = new Map([
     description: 'Change an assumption in a tax scenario, then trace the rules, evidence, and results in this enterprise planning prototype.',
     links: [['Read the case study', './docs/projects/civic-twin.md']]
   }],
+  ['agent-autopsy', {
+    title: 'Agent Autopsy', coverPath: 'docs/hero1440.jpg', coverAlt: 'An incident in Frankfurt and two release decisions', subject: ['Release', 'decisions'], color: '#98d7f9', icon: 'ledger',
+    description: 'A build passes 200 tests, but Frankfurt receives Dubai’s results. Trace the mistake in Sentry and decide whether to ship.',
+    links: [['Try the investigation', 'https://agent-autopsy.ababiltechnology.com/#play'], ['Watch the demo', 'https://youtu.be/7qC7wkNA8xA']]
+  }],
+  ['greyhaven', {
+    title: 'Greyhaven Radio', coverPath: 'docs/opening.png', coverAlt: 'Four possible stations on the Greyhaven chart', subject: ['Radio', 'mystery'], color: '#b2c6f6', icon: 'map',
+    description: 'Three knocks come through a cable the rescue captain is about to cut. Follow the sounds or captions to find the missing lineman.',
+    links: [['Play in the browser', 'https://greyhaven.ababiltechnology.com/']]
+  }],
+  ['skybreak-black-rain', {
+    title: 'Skybreak · Black Rain', coverPath: 'docs/Kiosk.jpg', coverAlt: 'A gunship protecting Platform 09 in Black Rain', subject: ['Missile', 'defence'], color: '#e3a486', icon: 'award',
+    description: 'Protect an offshore rig for 55 seconds. Race the local leader and replay the closest interception for spectators on a second screen.',
+    links: [['Play the booth game', 'https://theihtishaam.github.io/skybreak-black-rain/#booth'], ['Watch the demo', 'https://youtu.be/f_Kmg52i2l8']]
+  }],
+  ['neon-reflex', {
+    title: 'Neon Reflex', coverPath: 'docs/images/welcome.jpg', coverAlt: 'Neon Reflex arcade course and six-ring duel', subject: ['Arcade', 'duels'], color: '#a8efdf', icon: 'ledger',
+    description: 'Race through 36 rings, replay the moment the lead changed and challenge the next player to beat those six rings.',
+    links: [['Play Neon Reflex', 'https://neon-reflex.ababiltechnology.com/'], ['Watch the demo', 'https://youtu.be/nLoxdANhb78']]
+  }],
   ['theihtishaam', {
     title: 'GitHub Profile', coverAlt: 'The source repository that builds this project gallery', subject: ['Portfolio', 'source'], color: '#b9cfe2', icon: 'portfolio',
     description: 'The source for this gallery, including the repository index and the scripts that verify package downloads.'
   }]
 ]);
 
-const rank = new Map(['agents-brain', 'GTA-6-Interactive-Map-and-Loot-Tracker', 'omni-skills-forge', 'Procure-guard-ai', 'exactwork-skills', 'CiviTwin'].map((name, index) => [name, index]));
+const rank = new Map(['agents-brain', 'ai-change-reviewer', 'Wondertrail', 'GTA-6-Interactive-Map-and-Loot-Tracker', 'omni-skills-forge', 'Procure-guard-ai', 'exactwork-skills', 'CiviTwin'].map((name, index) => [name, index]));
 rank.set('theihtishaam', Infinity);
 export const projectOrder = (a, b) =>
   (rank.get(a.name) ?? 100) - (rank.get(b.name) ?? 100) ||
@@ -133,7 +163,9 @@ export function projectGrid(repositories, date) {
     const description = info.description || repo.description || 'Browse the files and project history on GitHub.';
     const links = (info.links || []).map(([label, href]) => '<a href="' + xml(href) + '">' + xml(label) + '</a>');
     const detail = [xml(repo.language || ''), ...links].filter(Boolean).join(' · ');
-    const cover = './assets/' + (info.coverAlt ? 'covers/' + encodeURIComponent(repo.name) + '.webp' : 'repos/' + encodeURIComponent(repo.name) + '.svg');
+    const cover = info.coverPath
+      ? 'https://raw.githubusercontent.com/theihtishaam/' + encodeURIComponent(repo.name) + '/main/' + info.coverPath
+      : './assets/' + (info.coverAlt ? 'covers/' + encodeURIComponent(repo.name) + '.webp' : 'repos/' + encodeURIComponent(repo.name) + '.svg');
     const unpaired = index === repositories.length - 1 && index % 2 === 0;
     const cell = unpaired ? 'colspan="2"' : 'width="50%"';
     const thumbnail = unpaired ? 'align="left" width="32%" hspace="10"' : 'width="100%"';

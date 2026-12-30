@@ -42,3 +42,18 @@ test('repository cards display received stars only when positive',()=>{
  assert.doesNotMatch(grid,/★ 0/);
  assert.match(grid,/★ 3/);
 });
+test('the new project cards survive refresh and use their own published covers',()=>{
+ const covers = {
+  'ai-change-reviewer': 'docs/preview.png', Wondertrail: 'docs/screens/cover.png',
+  'agent-autopsy': 'docs/hero1440.jpg', greyhaven: 'docs/opening.png',
+  'skybreak-black-rain': 'docs/Kiosk.jpg', 'neon-reflex': 'docs/images/welcome.jpg'
+ };
+ const names = ['theihtishaam', 'GTA-6-Interactive-Map-and-Loot-Tracker', ...Object.keys(covers).reverse(), 'agents-brain'];
+ const grid = projectGrid(names.map(repo), '2026-12-30');
+ const cardNames = Array.from(grid.matchAll(/<h3><a href="https:\/\/github\.com\/theihtishaam\/([^"]+)"/g), match=>match[1]);
+ assert.deepEqual(cardNames.slice(0,4), ['agents-brain','ai-change-reviewer','Wondertrail','GTA-6-Interactive-Map-and-Loot-Tracker']);
+ assert.deepEqual(cardNames.sort(), names.sort());
+ for(const [name, path] of Object.entries(covers)){
+  assert.ok(grid.includes(`src="https://raw.githubusercontent.com/theihtishaam/${name}/main/${path}"`),name);
+ }
+});
