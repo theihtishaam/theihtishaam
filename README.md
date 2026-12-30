@@ -1,6 +1,6 @@
 <h1><img src="./assets/folio/ihtisham-ahmad.png" width="100%" alt="Ihtisham Ahmad — Full-Stack Developer and AI Engineer. A fox follows a trail from a learning game to a code review."></h1>
 
-I build **developer tools and offline learning games**. In [AI Change Reviewer](https://github.com/theihtishaam/ai-change-reviewer), I ask whether a passing test would catch a lost save. In [Wondertrail](https://github.com/theihtishaam/Wondertrail), a child can steer a race car by solving a maths puzzle. Both run locally without an account.
+I build **developer tools and offline learning games**. In [AI Change Reviewer](https://github.com/theihtishaam/ai-change-reviewer), I help developers test just the code they decide to keep. In [Wondertrail](https://github.com/theihtishaam/Wondertrail), a child can steer a race car by solving a maths puzzle. Both run locally without an account.
 
 My day-to-day stack includes C#, ASP.NET Core, Angular, SQL Server, Python and TypeScript. I’m open to **software engineering and applied AI roles** and research collaborations. [LinkedIn](https://www.linkedin.com/in/ihtishamdeveloper/) · [Email](mailto:Theihtisham@outlook.com)
 
@@ -20,10 +20,10 @@ My day-to-day stack includes C#, ASP.NET Core, Angular, SQL Server, Python and T
 <p><sub>TypeScript · <a href="https://raw.githubusercontent.com/theihtishaam/agents-brain/v7.25.0/docs/assets/7.25.0-agent-traffic.gif">Recorded handoff</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<a title="See whether the last passing test still matches your Git changes. For SQLite saves, check if a test catches a missing record, a wrong owner or a corrupted value." href="https://github.com/theihtishaam/ai-change-reviewer"><img width="100%" src="https://raw.githubusercontent.com/theihtishaam/ai-change-reviewer/main/docs/preview.png" alt="Local Git review with a stale checkout test and edits outside the requested files"></a>
+<a title="Compare Git changes side by side, keep just the edits you want and test that exact selection. If it fails, find which omitted changes restore a passing test." href="https://github.com/theihtishaam/ai-change-reviewer"><img width="100%" src="https://raw.githubusercontent.com/theihtishaam/ai-change-reviewer/main/docs/dashboard.png" alt="A split code review with one accepted change and one rejected change"></a>
 <h3><a href="https://github.com/theihtishaam/ai-change-reviewer">AI Change Reviewer</a></h3>
-<p>See whether the last passing test still matches your Git changes. For SQLite saves, check if a test catches a missing record, a wrong owner or a corrupted value.</p>
-<p><sub>JavaScript · <a href="https://www.npmjs.com/package/@theihtisham/ai-change-reviewer">Install from npm</a> · <a href="https://github.com/theihtishaam/ai-change-reviewer#challenge-a-passing-test">Try the save challenge</a></sub></p>
+<p>Compare Git changes side by side, keep just the edits you want and test that exact selection. If it fails, find which omitted changes restore a passing test.</p>
+<p><sub>JavaScript · <a href="https://www.npmjs.com/package/@theihtisham/ai-change-reviewer">Install from npm</a> · <a href="https://github.com/theihtishaam/ai-change-reviewer/releases/download/v1.2.0/review-dashboard.html">Download the demo</a></sub></p>
 </td>
 </tr>
 <tr>
@@ -145,7 +145,7 @@ My day-to-day stack includes C#, ASP.NET Core, Angular, SQL Server, Python and T
 <!-- AUTO_LATEST_REPOSITORIES_START -->
 <img src="./assets/recent-projects.svg" width="100%" alt="AI Change Reviewer, created 2026-12-29. Wondertrail, created 2026-12-29. Agent Autopsy, created 2026-12-25">
 
-<a title="Created 2026-12-29 · See whether the last passing test still matches your Git changes. For SQLite saves, check if a test catches a missing record, a wrong owner or a corrupted value." href="https://github.com/theihtishaam/ai-change-reviewer">AI Change Reviewer</a> · <a title="Created 2026-12-29 · Trace letters, race through maths puzzles and practise 30 languages together on one device. Play offline without ads, accounts or tracking." href="https://github.com/theihtishaam/Wondertrail">Wondertrail</a> · <a title="Created 2026-12-25 · A build passes 200 tests, but Frankfurt receives Dubai’s results. Trace the mistake in Sentry and decide whether to ship." href="https://github.com/theihtishaam/agent-autopsy">Agent Autopsy</a>
+<a title="Created 2026-12-29 · Compare Git changes side by side, keep just the edits you want and test that exact selection. If it fails, find which omitted changes restore a passing test." href="https://github.com/theihtishaam/ai-change-reviewer">AI Change Reviewer</a> · <a title="Created 2026-12-29 · Trace letters, race through maths puzzles and practise 30 languages together on one device. Play offline without ads, accounts or tracking." href="https://github.com/theihtishaam/Wondertrail">Wondertrail</a> · <a title="Created 2026-12-25 · A build passes 200 tests, but Frankfurt receives Dubai’s results. Trace the mistake in Sentry and decide whether to ship." href="https://github.com/theihtishaam/agent-autopsy">Agent Autopsy</a>
 <!-- AUTO_LATEST_REPOSITORIES_END -->
 
 <!-- AUTO_RECEIVED_STARS_START -->

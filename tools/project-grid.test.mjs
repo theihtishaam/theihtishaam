@@ -44,7 +44,7 @@ test('repository cards display received stars only when positive',()=>{
 });
 test('the new project cards survive refresh and use their own published covers',()=>{
  const covers = {
-  'ai-change-reviewer': 'docs/preview.png', Wondertrail: 'docs/screens/cover.png',
+  'ai-change-reviewer': 'docs/dashboard.png', Wondertrail: 'docs/screens/cover.png',
   'agent-autopsy': 'docs/hero1440.jpg', greyhaven: 'docs/opening.png',
   'skybreak-black-rain': 'docs/Kiosk.jpg', 'neon-reflex': 'docs/images/welcome.jpg'
  };

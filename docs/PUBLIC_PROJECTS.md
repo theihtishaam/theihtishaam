@@ -3,7 +3,7 @@
 Updated 30 December 2026 · [Ihtisham Ahmad on GitHub](https://github.com/theihtishaam)
 
 - **[Agent Shadow Brain](https://github.com/theihtishaam/agents-brain)** — Save a decision or a handoff in one coding tool and pick it up in another. The Brain Hub shows recorded exchanges in the workspace.
-- **[AI Change Reviewer](https://github.com/theihtishaam/ai-change-reviewer)** — See whether the last passing test still matches your Git changes. For SQLite saves, check if a test catches a missing record, a wrong owner or a corrupted value.
+- **[AI Change Reviewer](https://github.com/theihtishaam/ai-change-reviewer)** — Compare Git changes side by side, keep just the edits you want and test that exact selection. If it fails, find which omitted changes restore a passing test.
 - **[Wondertrail](https://github.com/theihtishaam/Wondertrail)** — Trace letters, race through maths puzzles and practise 30 languages together on one device. Play offline without ads, accounts or tracking.
 - **[GTA 6 Loot Map](https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker)** — Choose a mission, plan a route across Leonida, and keep an offline field journal of loot and collectibles.
 - **[Omni Skills Forge](https://github.com/theihtishaam/omni-skills-forge)** — Search 50,000+ agent skills by task, turn on the ones a workspace needs, or combine several into a project skill.

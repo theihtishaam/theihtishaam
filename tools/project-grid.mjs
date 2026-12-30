@@ -8,9 +8,9 @@ const projects = new Map([
     links: [['Recorded handoff', 'https://raw.githubusercontent.com/theihtishaam/agents-brain/v7.25.0/docs/assets/7.25.0-agent-traffic.gif']]
   }],
   ['ai-change-reviewer', {
-    title: 'AI Change Reviewer', coverPath: 'docs/preview.png', coverAlt: 'Local Git review with a stale checkout test and edits outside the requested files', subject: ['Code', 'review'], color: '#94dcbd', icon: 'check',
-    description: 'See whether the last passing test still matches your Git changes. For SQLite saves, check if a test catches a missing record, a wrong owner or a corrupted value.',
-    links: [['Install from npm', 'https://www.npmjs.com/package/@theihtisham/ai-change-reviewer'], ['Try the save challenge', 'https://github.com/theihtishaam/ai-change-reviewer#challenge-a-passing-test']]
+    title: 'AI Change Reviewer', coverPath: 'docs/dashboard.png', coverAlt: 'A split code review with one accepted change and one rejected change', subject: ['Code', 'review'], color: '#94dcbd', icon: 'check',
+    description: 'Compare Git changes side by side, keep just the edits you want and test that exact selection. If it fails, find which omitted changes restore a passing test.',
+    links: [['Install from npm', 'https://www.npmjs.com/package/@theihtisham/ai-change-reviewer'], ['Download the demo', 'https://github.com/theihtishaam/ai-change-reviewer/releases/download/v1.2.0/review-dashboard.html']]
   }],
   ['Wondertrail', {
     title: 'Wondertrail', coverPath: 'docs/screens/cover.png', coverAlt: 'Wondertrail’s fox, handwriting practice, Number Rally and a pizza fraction puzzle', subject: ['Offline', 'learning'], color: '#ffcc73', icon: 'map',
