@@ -91,11 +91,20 @@ async function refreshNpm({npmOnly=false}={}){
   for(const error of catalog.errors)console.warn(error.package+': '+error.message);
  }catch(e){if(npmOnly)throw e;console.warn('Npm refresh skipped; preserving last verified snapshot:',e.message);}
 }
+// Keep the personal banner and bio separate from every generated section.
+async function writeReadme(current,next){
+ const marker='<a name="featured-projects"></a>';
+ const boundary=current.indexOf(marker);
+ if(boundary<0||!next.startsWith(current.slice(0,boundary+marker.length))){
+  throw Error('Profile refresh would change the personal introduction or its boundary');
+ }
+ await put('README.md',next);
+}
 async function replaceReadmeRegion(name,body){
  const before='<!-- '+name+'_START -->',after='<!-- '+name+'_END -->';
  const current=await readFile('README.md','utf8'),start=current.indexOf(before),end=current.indexOf(after);
  if(start<0||end<=start)throw Error('Missing README region '+name);
- await put('README.md',current.slice(0,start)+before+'\n'+body.trim()+'\n'+after+current.slice(end+after.length));
+ await writeReadme(current,current.slice(0,start)+before+'\n'+body.trim()+'\n'+after+current.slice(end+after.length));
 }
 
 /**
@@ -112,7 +121,7 @@ async function publishReadmeProjects(official,featured,date){
  for(const repo of repositories)await put('assets/repos/'+repo.name+'.svg',projectCard(repo));
  const region=before+'\n'+grid+after;
  const next=current.slice(0,start)+region+current.slice(end+after.length);
- await put('README.md',next);
+ await writeReadme(current,next);
 }
 async function main(){
  const npmOnly=process.argv.includes('--npm-only');

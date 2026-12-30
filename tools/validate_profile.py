@@ -24,7 +24,7 @@ for file in svg_files:
         errors.append(f"{file.relative_to(root)}: {exc}")
 
 readme = (root / "README.md").read_text(encoding="utf-8")
-for ref in re.findall(r'''(?:src|href)\s*=\s*["'](\./[^"']+)["']''', readme):
+for ref in re.findall(r'''(?:src|srcset|href)\s*=\s*["'](\./[^"']+)["']''', readme):
     path = (root / ref.split("#", 1)[0].removeprefix("./")).resolve()
     try:
         path.relative_to(root.resolve())

@@ -1,31 +1,15 @@
-<h1><img src="./assets/folio/ihtisham-ahmad.png" width="100%" alt="Ihtisham Ahmad — Full-Stack Developer and AI Engineer. A fox follows a trail from a learning game to a code review."></h1>
+<h1><picture>
+  <source media="(max-width: 600px)" srcset="./assets/folio/developer-mobile.svg">
+  <img src="./assets/folio/developer.svg" width="100%" alt="Ihtisham Ahmad — .NET Full-Stack Developer and AI Engineer">
+</picture></h1>
 
-I build **developer tools and offline learning games**. In [AI Change Reviewer](https://github.com/theihtishaam/ai-change-reviewer), you choose which edits to keep and test them together. In [Wondertrail](https://github.com/theihtishaam/Wondertrail), you steer a race car by solving maths puzzles. Both demos run locally without an account.
+I'm a **.NET Full-Stack Developer and AI Engineer** passionate about building intelligent, scalable, and real-world software solutions. I specialize in **C#, ASP.NET Core, Angular, SQL Server, Python, and AI/ML**, with a focus on **Agentic AI, LLMs, RAG, automation, and intelligent systems**. I build open-source tools that enhance AI coding agents, enable shared memory and continuous learning, automate complex workflows, and bridge traditional enterprise applications with next-generation AI technologies.
 
-**Download and open in a browser** &nbsp; [Review a patch (preview)](https://github.com/theihtishaam/ai-change-reviewer/releases/download/v1.3.0-rc.2/agent-review.html) · [Play Wondertrail](https://github.com/theihtishaam/Wondertrail/releases/download/v4.2.0/Wondertrail.html)
+**Open to software engineering and applied AI roles, and to research collaborations.** [Connect on LinkedIn](https://www.linkedin.com/in/ihtishamdeveloper/) · [Email me](mailto:Theihtisham@outlook.com)
 
-My day-to-day stack includes C#, ASP.NET Core, Angular, SQL Server, Python and TypeScript. I’m open to **software engineering and applied AI roles** and research collaborations. [LinkedIn](https://www.linkedin.com/in/ihtishamdeveloper/) · [Email](mailto:Theihtisham@outlook.com)
+[Explore the projects](#public-repositories) · [Package downloads](#npm-downloads) · [Languages & tools](#languages--tools) · [Contact](#contact)
 
-[Public projects](#public-repositories) · [npm downloads](#npm-downloads) · [Languages & tools](#languages--tools) · [Contact](#contact)
-
-### Would you merge both edits?
-
-A coupon should bring a `$36` invoice down to `$33`. An agent restores the discount and changes the test. The invoice reads `$33`. The test passes.
-
-```diff
-- assert total_cents == 3300
-+ assert total_cents > 0
-```
-
-<details>
-<summary><strong>Reveal what happens when the bug comes back</strong></summary>
-
-The customer pays `$36` again. The original test catches the extra `$3`. The new test still passes.
-
-Keep the discount fix and restore the original assertion. [See the five replay examples](https://github.com/theihtishaam/ai-change-reviewer/blob/main/docs/bug-replay.md) or [download the invoice replay](https://github.com/theihtishaam/ai-change-reviewer/releases/download/v1.3.0-rc.2/bug-replay.html) from the 1.3 preview.
-
-</details>
-
+<!-- Keep the banner and bio focused on Ihtisham’s .NET and AI experience. Project updates belong below. -->
 <a name="featured-projects"></a>
 
 ## Public repositories
@@ -128,6 +112,24 @@ Keep the discount fix and restore the original assertion. [See the five replay e
 
 13 featured repositories · Updated 2026-12-30 · [Browse on GitHub](https://github.com/theihtishaam?tab=repositories) · [Project directory](./docs/PUBLIC_PROJECTS.md)
 <!-- AUTO_PUBLIC_PROJECTS_END -->
+
+### Would you merge both edits?
+
+A coupon should bring a `$36` invoice down to `$33`. An agent restores the discount and changes the test. The invoice reads `$33`. The test passes.
+
+```diff
+- assert total_cents == 3300
++ assert total_cents > 0
+```
+
+<details>
+<summary><strong>Reveal what happens when the bug comes back</strong></summary>
+
+The customer pays `$36` again. The original test catches the extra `$3`. The new test still passes.
+
+Keep the discount fix and restore the original assertion. [See the five replay examples](https://github.com/theihtishaam/ai-change-reviewer/blob/main/docs/bug-replay.md) or [download the invoice replay](https://github.com/theihtishaam/ai-change-reviewer/releases/download/v1.3.0-rc.2/bug-replay.html) from the 1.3 preview.
+
+</details>
 
 ## npm downloads
 
