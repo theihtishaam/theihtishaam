@@ -73,33 +73,7 @@ I'm a **.NET Full-Stack Developer and AI Engineer** passionate about building in
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a title="A build passes 200 tests, but Frankfurt receives Dubai’s results. Trace the mistake in Sentry and decide whether to ship." href="https://github.com/theihtishaam/agent-autopsy"><img width="100%" src="https://raw.githubusercontent.com/theihtishaam/agent-autopsy/main/docs/hero1440.jpg" alt="An incident in Frankfurt and two release decisions"></a>
-<h3><a href="https://github.com/theihtishaam/agent-autopsy">Agent Autopsy</a> · ★ 1</h3>
-<p>A build passes 200 tests, but Frankfurt receives Dubai’s results. Trace the mistake in Sentry and decide whether to ship.</p>
-<p><sub>JavaScript · <a href="https://agent-autopsy.ababiltechnology.com/#play">Try the investigation</a> · <a href="https://youtu.be/7qC7wkNA8xA">Watch the demo</a></sub></p>
-</td>
-<td width="50%" valign="top">
-<a title="Three knocks come through a cable the rescue captain is about to cut. Follow the sounds or captions to find the missing lineman." href="https://github.com/theihtishaam/greyhaven"><img width="100%" src="https://raw.githubusercontent.com/theihtishaam/greyhaven/main/docs/opening.png" alt="Four possible stations on the Greyhaven chart"></a>
-<h3><a href="https://github.com/theihtishaam/greyhaven">Greyhaven Radio</a> · ★ 1</h3>
-<p>Three knocks come through a cable the rescue captain is about to cut. Follow the sounds or captions to find the missing lineman.</p>
-<p><sub>JavaScript · <a href="https://greyhaven.ababiltechnology.com/">Play in the browser</a></sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a title="Protect an offshore rig for 55 seconds. Race the local leader and replay the closest interception for spectators on a second screen." href="https://github.com/theihtishaam/skybreak-black-rain"><img width="100%" src="https://raw.githubusercontent.com/theihtishaam/skybreak-black-rain/main/docs/Kiosk.jpg" alt="A gunship protecting Platform 09 in Black Rain"></a>
-<h3><a href="https://github.com/theihtishaam/skybreak-black-rain">Skybreak · Black Rain</a> · ★ 1</h3>
-<p>Protect an offshore rig for 55 seconds. Race the local leader and replay the closest interception for spectators on a second screen.</p>
-<p><sub>JavaScript · <a href="https://theihtishaam.github.io/skybreak-black-rain/#booth">Play the booth game</a> · <a href="https://youtu.be/f_Kmg52i2l8">Watch the demo</a></sub></p>
-</td>
-<td width="50%" valign="top">
-<a title="Race through 36 rings, replay the moment the lead changed and challenge the next player to beat those six rings." href="https://github.com/theihtishaam/neon-reflex"><img width="100%" src="https://raw.githubusercontent.com/theihtishaam/neon-reflex/main/docs/images/welcome.jpg" alt="Neon Reflex arcade course and six-ring duel"></a>
-<h3><a href="https://github.com/theihtishaam/neon-reflex">Neon Reflex</a> · ★ 1</h3>
-<p>Race through 36 rings, replay the moment the lead changed and challenge the next player to beat those six rings.</p>
-<p><sub>JavaScript · <a href="https://neon-reflex.ababiltechnology.com/">Play Neon Reflex</a> · <a href="https://youtu.be/nLoxdANhb78">Watch the demo</a></sub></p>
-</td>
-</tr>
+
 <tr>
 <td colspan="2" valign="top">
 <a title="The source for this gallery, including the repository index and the scripts that verify package downloads." href="https://github.com/theihtishaam/theihtishaam"><img align="left" width="32%" hspace="10" src="./assets/covers/theihtishaam.webp" alt="The source repository that builds this project gallery"></a>
