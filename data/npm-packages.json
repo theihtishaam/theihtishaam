@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "maintainer": "theihtisham",
   "threshold": 1000,
-  "refreshedAt": "2026-12-29T16:32:16.569Z",
+  "refreshedAt": "2026-12-31T16:24:56.914Z",
   "discoveryComplete": true,
   "packages": [
     {
@@ -12,20 +12,20 @@
       "deprecated": null,
       "url": "https://www.npmjs.com/package/@theihtisham/agent-shadow-brain",
       "repository": "git+https://github.com/theihtishaam/agents-brain.git",
-      "downloads": 8162,
-      "last30Days": 922,
-      "recentStart": "2026-11-29",
-      "recentEnd": "2026-12-28",
+      "downloads": 8454,
+      "last30Days": 1158,
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-30",
       "coverageStart": "2026-04-10",
-      "coverageEnd": "2026-12-28",
+      "coverageEnd": "2026-12-30",
       "completeSinceCreation": true,
-      "refreshedAt": "2026-12-29T16:32:13.346Z",
+      "refreshedAt": "2026-12-31T16:24:54.819Z",
       "status": "verified",
       "receipts": [
         {
-          "downloads": 8162,
+          "downloads": 8454,
           "start": "2026-04-10",
-          "end": "2026-12-28",
+          "end": "2026-12-30",
           "package": "@theihtisham/agent-shadow-brain"
         }
       ]
@@ -37,20 +37,20 @@
       "deprecated": null,
       "url": "https://www.npmjs.com/package/omni-skills-forge",
       "repository": "git+https://github.com/theihtishaam/omni-skills-forge.git",
-      "downloads": 157895,
-      "last30Days": 8412,
-      "recentStart": "2026-11-29",
-      "recentEnd": "2026-12-28",
+      "downloads": 158647,
+      "last30Days": 9136,
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-30",
       "coverageStart": "2026-04-12",
-      "coverageEnd": "2026-12-28",
+      "coverageEnd": "2026-12-30",
       "completeSinceCreation": true,
-      "refreshedAt": "2026-12-29T16:32:14.292Z",
+      "refreshedAt": "2026-12-31T16:24:55.246Z",
       "status": "verified",
       "receipts": [
         {
-          "downloads": 157895,
+          "downloads": 158647,
           "start": "2026-04-12",
-          "end": "2026-12-28",
+          "end": "2026-12-30",
           "package": "omni-skills-forge"
         }
       ]
@@ -62,20 +62,20 @@
       "deprecated": null,
       "url": "https://www.npmjs.com/package/@theihtisham/exactwork-skills",
       "repository": "git+https://github.com/theihtishaam/exactwork-skills.git",
-      "downloads": 991,
-      "last30Days": 243,
-      "recentStart": "2026-11-29",
-      "recentEnd": "2026-12-28",
+      "downloads": 999,
+      "last30Days": 239,
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-30",
       "coverageStart": "2026-11-13",
-      "coverageEnd": "2026-12-28",
+      "coverageEnd": "2026-12-30",
       "completeSinceCreation": true,
-      "refreshedAt": "2026-12-29T16:32:16.569Z",
+      "refreshedAt": "2026-12-31T16:24:56.014Z",
       "status": "verified",
       "receipts": [
         {
-          "downloads": 991,
+          "downloads": 999,
           "start": "2026-11-13",
-          "end": "2026-12-28",
+          "end": "2026-12-30",
           "package": "@theihtisham/exactwork-skills"
         }
       ]
@@ -87,21 +87,46 @@
       "deprecated": null,
       "url": "https://www.npmjs.com/package/gta6-loot-map",
       "repository": "git+https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker.git",
-      "downloads": 983,
-      "last30Days": 270,
-      "recentStart": "2026-11-29",
-      "recentEnd": "2026-12-28",
+      "downloads": 999,
+      "last30Days": 268,
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-30",
       "coverageStart": "2026-11-21",
-      "coverageEnd": "2026-12-28",
+      "coverageEnd": "2026-12-30",
       "completeSinceCreation": true,
-      "refreshedAt": "2026-12-29T16:32:15.465Z",
+      "refreshedAt": "2026-12-31T16:24:56.242Z",
       "status": "verified",
       "receipts": [
         {
-          "downloads": 983,
+          "downloads": 999,
           "start": "2026-11-21",
-          "end": "2026-12-28",
+          "end": "2026-12-30",
           "package": "gta6-loot-map"
+        }
+      ]
+    },
+    {
+      "name": "@theihtisham/ai-change-reviewer",
+      "description": "Review local Git changes, detect stale checks and challenge passing SQLite tests with dropped, misplaced and corrupted saves.",
+      "version": "1.1.0",
+      "deprecated": null,
+      "url": "https://www.npmjs.com/package/@theihtisham/ai-change-reviewer",
+      "repository": "git+https://github.com/theihtishaam/ai-change-reviewer.git",
+      "downloads": 530,
+      "last30Days": 530,
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-30",
+      "coverageStart": "2026-12-30",
+      "coverageEnd": "2026-12-30",
+      "completeSinceCreation": true,
+      "refreshedAt": "2026-12-31T16:24:56.914Z",
+      "status": "verified",
+      "receipts": [
+        {
+          "downloads": 530,
+          "start": "2026-12-30",
+          "end": "2026-12-30",
+          "package": "@theihtisham/ai-change-reviewer"
         }
       ]
     }

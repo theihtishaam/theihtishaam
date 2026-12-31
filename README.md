@@ -108,7 +108,7 @@ Keep the discount fix and restore the original assertion. [See the five replay e
 ## npm downloads
 
 <!-- AUTO_NPM_PACKAGES_START -->
-<a href="./data/npm-packages.json"><img width="100%" src="./assets/npm-packages/lifetime-c7d0fd24effcac89435c414822502768616d307a.svg" alt="Total npm downloads since launch: Omni Skills Forge 157,895 through 2026-12-28, Agent Shadow Brain 8,162 through 2026-12-28, ExactWork Skills 991 through 2026-12-28, GTA 6 Loot Map 983 through 2026-12-28"></a>
+<a href="./data/npm-packages.json"><img width="100%" src="./assets/npm-packages/lifetime-ec2afc9239bf065a7b65e7adc6801b15d9995650.svg" alt="Total npm downloads since launch: Omni Skills Forge 158,647 through 2026-12-30, Agent Shadow Brain 8,454 through 2026-12-30, ExactWork Skills 999 through 2026-12-30, GTA 6 Loot Map 999 through 2026-12-30"></a>
 
 <a href="https://www.npmjs.com/package/omni-skills-forge">Omni Skills Forge</a> · <a href="https://www.npmjs.com/package/@theihtisham/agent-shadow-brain">Agent Shadow Brain</a> · <a href="https://www.npmjs.com/package/@theihtisham/exactwork-skills">ExactWork Skills</a> · <a href="https://www.npmjs.com/package/gta6-loot-map">GTA 6 Loot Map</a>
 <!-- AUTO_NPM_PACKAGES_END -->
