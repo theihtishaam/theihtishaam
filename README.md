@@ -108,9 +108,9 @@ Keep the discount fix and restore the original assertion. [See the five replay e
 ## npm downloads
 
 <!-- AUTO_NPM_PACKAGES_START -->
-<a href="./data/npm-packages.json"><img width="100%" src="./assets/npm-packages/lifetime-ec2afc9239bf065a7b65e7adc6801b15d9995650.svg" alt="Total npm downloads since launch: Omni Skills Forge 158,647 through 2026-12-30, Agent Shadow Brain 8,454 through 2026-12-30, ExactWork Skills 999 through 2026-12-30, GTA 6 Loot Map 999 through 2026-12-30"></a>
+<a href="./data/npm-packages.json"><img width="100%" src="./assets/npm-packages/lifetime-37e86164c25321b39c4d2e30b85f7348ab6b807b.svg" alt="Total npm downloads since launch: Omni Skills Forge 158,899 through 2026-12-31, Agent Shadow Brain 8,475 through 2026-12-31, GTA 6 Loot Map 1,006 through 2026-12-31, ExactWork Skills 999 through 2026-12-31"></a>
 
-<a href="https://www.npmjs.com/package/omni-skills-forge">Omni Skills Forge</a> · <a href="https://www.npmjs.com/package/@theihtisham/agent-shadow-brain">Agent Shadow Brain</a> · <a href="https://www.npmjs.com/package/@theihtisham/exactwork-skills">ExactWork Skills</a> · <a href="https://www.npmjs.com/package/gta6-loot-map">GTA 6 Loot Map</a>
+<a href="https://www.npmjs.com/package/omni-skills-forge">Omni Skills Forge</a> · <a href="https://www.npmjs.com/package/@theihtisham/agent-shadow-brain">Agent Shadow Brain</a> · <a href="https://www.npmjs.com/package/gta6-loot-map">GTA 6 Loot Map</a> · <a href="https://www.npmjs.com/package/@theihtisham/exactwork-skills">ExactWork Skills</a>
 <!-- AUTO_NPM_PACKAGES_END -->
 
 [Download records and reporting dates](./data/npm-packages.json) · [GTA’s daily download counter](https://raw.githubusercontent.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker/download-stats/.github/badges/npm-downloads.svg)

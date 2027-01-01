@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "maintainer": "theihtisham",
   "threshold": 1000,
-  "refreshedAt": "2026-12-31T16:24:56.914Z",
+  "refreshedAt": "2027-01-01T16:41:39.180Z",
   "discoveryComplete": true,
   "packages": [
     {
@@ -12,20 +12,20 @@
       "deprecated": null,
       "url": "https://www.npmjs.com/package/@theihtisham/agent-shadow-brain",
       "repository": "git+https://github.com/theihtishaam/agents-brain.git",
-      "downloads": 8454,
-      "last30Days": 1158,
-      "recentStart": "2026-12-01",
-      "recentEnd": "2026-12-30",
+      "downloads": 8475,
+      "last30Days": 1175,
+      "recentStart": "2026-12-02",
+      "recentEnd": "2026-12-31",
       "coverageStart": "2026-04-10",
-      "coverageEnd": "2026-12-30",
+      "coverageEnd": "2026-12-31",
       "completeSinceCreation": true,
-      "refreshedAt": "2026-12-31T16:24:54.819Z",
+      "refreshedAt": "2027-01-01T16:41:34.910Z",
       "status": "verified",
       "receipts": [
         {
-          "downloads": 8454,
+          "downloads": 8475,
           "start": "2026-04-10",
-          "end": "2026-12-30",
+          "end": "2026-12-31",
           "package": "@theihtisham/agent-shadow-brain"
         }
       ]
@@ -37,21 +37,46 @@
       "deprecated": null,
       "url": "https://www.npmjs.com/package/omni-skills-forge",
       "repository": "git+https://github.com/theihtishaam/omni-skills-forge.git",
-      "downloads": 158647,
-      "last30Days": 9136,
-      "recentStart": "2026-12-01",
-      "recentEnd": "2026-12-30",
+      "downloads": 158899,
+      "last30Days": 9375,
+      "recentStart": "2026-12-02",
+      "recentEnd": "2026-12-31",
       "coverageStart": "2026-04-12",
-      "coverageEnd": "2026-12-30",
+      "coverageEnd": "2026-12-31",
       "completeSinceCreation": true,
-      "refreshedAt": "2026-12-31T16:24:55.246Z",
+      "refreshedAt": "2027-01-01T16:41:35.633Z",
       "status": "verified",
       "receipts": [
         {
-          "downloads": 158647,
+          "downloads": 158899,
           "start": "2026-04-12",
-          "end": "2026-12-30",
+          "end": "2026-12-31",
           "package": "omni-skills-forge"
+        }
+      ]
+    },
+    {
+      "name": "gta6-loot-map",
+      "description": "GTA 6 Loot Map by theihtishaam. Explore Leonida, find loot and collectibles, plan GPS routes, and track community discoveries.",
+      "version": "0.1.5",
+      "deprecated": null,
+      "url": "https://www.npmjs.com/package/gta6-loot-map",
+      "repository": "git+https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker.git",
+      "downloads": 1006,
+      "last30Days": 268,
+      "recentStart": "2026-12-02",
+      "recentEnd": "2026-12-31",
+      "coverageStart": "2026-11-21",
+      "coverageEnd": "2026-12-31",
+      "completeSinceCreation": true,
+      "refreshedAt": "2027-01-01T16:41:38.096Z",
+      "status": "verified",
+      "receipts": [
+        {
+          "downloads": 1006,
+          "start": "2026-11-21",
+          "end": "2026-12-31",
+          "package": "gta6-loot-map"
         }
       ]
     },
@@ -63,45 +88,20 @@
       "url": "https://www.npmjs.com/package/@theihtisham/exactwork-skills",
       "repository": "git+https://github.com/theihtishaam/exactwork-skills.git",
       "downloads": 999,
-      "last30Days": 239,
-      "recentStart": "2026-12-01",
-      "recentEnd": "2026-12-30",
+      "last30Days": 230,
+      "recentStart": "2026-12-02",
+      "recentEnd": "2026-12-31",
       "coverageStart": "2026-11-13",
-      "coverageEnd": "2026-12-30",
+      "coverageEnd": "2026-12-31",
       "completeSinceCreation": true,
-      "refreshedAt": "2026-12-31T16:24:56.014Z",
+      "refreshedAt": "2027-01-01T16:41:37.025Z",
       "status": "verified",
       "receipts": [
         {
           "downloads": 999,
           "start": "2026-11-13",
-          "end": "2026-12-30",
+          "end": "2026-12-31",
           "package": "@theihtisham/exactwork-skills"
-        }
-      ]
-    },
-    {
-      "name": "gta6-loot-map",
-      "description": "GTA 6 Loot Map by theihtishaam. Explore Leonida, find loot and collectibles, plan GPS routes, and track community discoveries.",
-      "version": "0.1.5",
-      "deprecated": null,
-      "url": "https://www.npmjs.com/package/gta6-loot-map",
-      "repository": "git+https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker.git",
-      "downloads": 999,
-      "last30Days": 268,
-      "recentStart": "2026-12-01",
-      "recentEnd": "2026-12-30",
-      "coverageStart": "2026-11-21",
-      "coverageEnd": "2026-12-30",
-      "completeSinceCreation": true,
-      "refreshedAt": "2026-12-31T16:24:56.242Z",
-      "status": "verified",
-      "receipts": [
-        {
-          "downloads": 999,
-          "start": "2026-11-21",
-          "end": "2026-12-30",
-          "package": "gta6-loot-map"
         }
       ]
     },
@@ -112,20 +112,20 @@
       "deprecated": null,
       "url": "https://www.npmjs.com/package/@theihtisham/ai-change-reviewer",
       "repository": "git+https://github.com/theihtishaam/ai-change-reviewer.git",
-      "downloads": 530,
-      "last30Days": 530,
-      "recentStart": "2026-12-01",
-      "recentEnd": "2026-12-30",
+      "downloads": 549,
+      "last30Days": 549,
+      "recentStart": "2026-12-02",
+      "recentEnd": "2026-12-31",
       "coverageStart": "2026-12-30",
-      "coverageEnd": "2026-12-30",
+      "coverageEnd": "2026-12-31",
       "completeSinceCreation": true,
-      "refreshedAt": "2026-12-31T16:24:56.914Z",
+      "refreshedAt": "2027-01-01T16:41:39.180Z",
       "status": "verified",
       "receipts": [
         {
-          "downloads": 530,
+          "downloads": 549,
           "start": "2026-12-30",
-          "end": "2026-12-30",
+          "end": "2026-12-31",
           "package": "@theihtisham/ai-change-reviewer"
         }
       ]
